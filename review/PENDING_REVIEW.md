@@ -1,27 +1,35 @@
 # 待审核论文（免费元数据版本）
 
-运行日期：2026-10-27（UTC）
+运行日期：2026-12-05（UTC）
 
 ⚠️ **仅供人工审核；尚未公开发布。** 内容由 OpenAlex 元数据和关键词规则生成，中文摘要没有自动翻译，请核实原文、日期、相关性并改写摘要。
 
 审核时在 PR 的 Files changed 中核查 papers.json；移除不合适论文后再合并。
 
-- **[Personalized LLM Recommendation with Semantic IDs: Autoregressive Beam Search vs. Multi-Token Prediction](https://doi.org/10.48550/arxiv.2610.15864)**（2026；生成式推荐；匹配分 15）
-  - 标签：Semantic ID
-  - 英文摘要（未经过 AI 翻译）: Large-scale personalization is shifting from embedding-table retrieval to LLM-based recommenders that generate the Semantic ID (SID) of the item to recommend, where each SID is a short sequence of discrete hierarchical content codes. A single instruction-tuned model can then unify retrieval, content understanding, and language, and recommend brand-new titles from their content alone using SID; then, how should…
+- **[Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation](https://doi.org/10.48550/arxiv.2612.01219)**（2026；生成式推荐；匹配分 20）
+  - 标签：Semantic ID, RQ-VAE, 码本稳定性
+  - 英文摘要（未经过 AI 翻译）: Residual Quantization (RQ) has been widely adopted for constructing item semantic IDs in generative recommendation. While previous efforts have focused on incorporating collaborative information through elaborate training objectives, the residual quantization strategy itself has rarely been examined. In particular, RQ still suffers from two fundamental limitations. (I) Hierarchy: residual quantization greedily…
 
-- **[Evolving Semantic Indexes for Generative Retrieval](https://doi.org/10.48550/arxiv.2610.28568)**（2026；生成式推荐；匹配分 14）
-  - 标签：Semantic ID
-  - 英文摘要（未经过 AI 翻译）: Generative retrieval (GR) casts search and recommendation as autoregressive generation of discrete semantic identifiers (SIDs). SID design largely determines GR quality, but its discrete, interdependent components (SID construction, collision handling, decoding, and training) cannot be optimized end-to-end with gradients and remain largely hand-designed. We introduce a framework that improves these components …
+- **[Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](https://doi.org/10.48550/arxiv.2611.40349)**（2026；生成式推荐；匹配分 16）
+  - 标签：Semantic ID, RQ-VAE
+  - 英文摘要（未经过 AI 翻译）: Semantic IDs have emerged as an effective representation for generative recommendation, where each item is represented by multiple discrete codes. These codes are typically serialized along the user interaction sequence into a flattened token sequence for generative modeling. However, such a formulation couples two structurally different sources of positional variation: the sequential order of user interaction…
 
-- **[Beyond Semantic IDs: Finite-Beam Reachability and Continuous-Query Generation in Generative Recommendation](https://doi.org/10.48550/arxiv.2610.12977)**（2026；生成式推荐；匹配分 13）
-  - 标签：Semantic ID
-  - 英文摘要（未经过 AI 翻译）: Generative recommendation (GR) of social media platforms commonly retrieves items by autoregressively decoding discrete Semantic IDs (SIDs) with finite-width beam search. This work examines how this output interface constrains whether held-out targets enter finite returned lists, while distinguishing catalog-wide scoreability from empirical top-K support. We introduce two continuous-query paradigms: CQG-Single…
+- **[Quantization Everywhere with Rotated Fourier Surrogate](https://doi.org/10.48550/arxiv.2612.00568)**（2026；生成式推荐；匹配分 8）
+  - 标签：生成式推荐
+  - 英文摘要（未经过 AI 翻译）: Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To…
 
-- **[UniSGR-V2: Stepwise Target-Side Feature Anticipation and Crossing for Generative Recommendation](https://doi.org/10.48550/arxiv.2610.16132)**（2026；生成式推荐；匹配分 12）
+- **[A Recommender System for Developing Marketing Strategies for Online Products Based on Sentiment Analysis of User Reviews Using Deep Learning Algorithms](https://doi.org/10.61838/kman.jtesm.535)**（2027；生成式推荐；匹配分 7）
+  - 标签：市场情绪, 生成式推荐
+  - 英文摘要（未经过 AI 翻译）: This study aimed to develop a recommender system for formulating marketing strategies for online products based on sentiment analysis of user reviews and to compare the performance of deep learning algorithms in predicting product sales. This applied, descriptive-analytical study was based on textual data obtained from users of an online store. User reviews of products were employed as the primary input data, …
+
+- **[Benchmarking Embedding Compression as Physical Design for Vector Retrieval](https://doi.org/10.48786/edbt.2027.29)**（2026；生成式推荐；匹配分 7）
   - 标签：码本稳定性
-  - 英文摘要（未经过 AI 翻译）: Semantic-ID-based generative recommendation unifies retrieval and ranking through autoregressive decoding but differs structurally from discriminative models, which can directly access rich target-item side features. The attributes are compressed into a finite codebook during quantization, while the target item remains undetermined during decoding and its features cannot be looked up. This target-side feature …
+  - 英文摘要（未经过 AI 翻译）: Every vector database stores one dense embedding for each object, and the physical layout of that embedding column, from raw floats to reduced precision, quantized codes, or chained codecs, directly affects memory use, hardware cost, and retrieval quality. Yet this deployment decision is often made after a visual check to see whether a codec's quality loss appears acceptable. Such a practice cannot separate re…
 
-- **[WeGR: Towards Unified Generative Retrieval via Behavior-aware Tokenization and Preference Alignment](https://doi.org/10.48550/arxiv.2610.16979)**（2026；生成式推荐；匹配分 12）
-  - 标签：码本稳定性
-  - 英文摘要（未经过 AI 翻译）: Generative retrieval (GR) offers a promising paradigm for industrial search by unifying candidate generation within an autoregressive framework. However, effectively leveraging user behaviors in industrial GR remains challenging: existing SID tokenization methods struggle to preserve collaborative signals while maintaining balanced codebook utilization, whereas reinforcement learning (RL) for prioritizing high…
+- **[The Political Economy of Canadian Telecommunications: Regulation, Competition, and Consolidation from the Nineteenth Century to the Platform Era](https://doi.org/10.1017/9781009775632.034)**（2026；金融市场；匹配分 6）
+  - 标签：金融市场
+  - 英文摘要（未经过 AI 翻译）: Telecommunications are network, platform, and utility industries and have been deeply tied to the advent of regulated capitalism in Canada from the late nineteenth century onward. Over four eras, overlapping regional, provincial, and national markets took shape – beginning with Bell’s early struggles with telegraph companies, the rise of public systems in the Prairies, and the extension of federal oversight to…
+
+- **["None of This Is Normal": The Golden Age of Legal Bribery](https://openalex.org/W7167871313)**（2026；金融市场；匹配分 5）
+  - 标签：特朗普言论, 黄金
+  - 英文摘要（未经过 AI 翻译）: Pennsylvania who signed a petition circulated by his super PAC. 5 The petition was nominally "in support of free speech [and the] right to bear arms."6 Musk delivered such rewards, replete with oversized sweepstakes checks, that garnered exactly the attention, publicity, and incentives of the spectacle-by-design. 7 Functionally, however, Musk's petition-based rewards had little to do with free speech or the ri…
