@@ -134,5 +134,101 @@
     "status": "待读",
     "url": "https://doi.org/10.48550/arxiv.2610.16979",
     "notes": "OpenAlex: https://openalex.org/W7221834881\n作者: Jiajun Han, Guoxin Ma, Felix, Liangsheng Xu, Ruiqi Yu\n发表日期: 2026-10-12\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.01219",
+    "title": "Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID",
+      "RQ-VAE",
+      "码本稳定性"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Residual Quantization (RQ) has been widely adopted for constructing item semantic IDs in generative recommendation. While previous efforts have focused on incorporating collaborative information through elaborate training objectives, the residual quantization strategy itself has rarely been examined. In particular, RQ still suffers from two fundamental limitations. (I) Hierarchy: residual quantization greedily encodes as much information as possible at each stage, yet provides no principled guarantee of the desired coarse-to-fine hierarchy. (II) Stability: RQ-based quantizers are known to be sensitive to codebook initialization and checkpoint cherry-picking, resulting in unstable performance and poor reproducibility. In this paper, we propose Structure Diffusion Quantization (SDQ), which interprets residual quantization stages as discretized graph diffusion at different time steps. SDQ offers three key advantages. First, based on Dirichlet energy, SDQ formally characterizes the common information encoded at each quantization stage, enabling an energy-guided hierarchical organization ",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.01219",
+    "notes": "OpenAlex: https://openalex.org/W7242257340\n作者: Cong Xu, Zihan Liao, Lingxiao Wei, Jun Wang, Wei Zhang\n发表日期: 2026-12-01\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2611.40349",
+    "title": "Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID",
+      "RQ-VAE"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Semantic IDs have emerged as an effective representation for generative recommendation, where each item is represented by multiple discrete codes. These codes are typically serialized along the user interaction sequence into a flattened token sequence for generative modeling. However, such a formulation couples two structurally different sources of positional variation: the sequential order of user interactions and the hierarchical order induced by residual quantization. We argue that these two structures should be modeled on their respective positional axes. Based on this insight, we propose SimPos, a simple structure-aware positional modeling method that replaces the Transformer backbone's positional encoding with separate interaction-level and residual-level attention biases, requiring no additional learnable parameters. Experiments on four real-world recommendation datasets with different backbones and residual tokenizers show that SimPos consistently outperforms existing positional encoding methods, with relative gains of up to +24.88% in Recall@5. These results indicate that po",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2611.40349",
+    "notes": "OpenAlex: https://openalex.org/W7241946593\n作者: Yuqing Liu, Huiyuan Chen, Jingru Cheng, Geo Zhang, Philip S. Yu\n发表日期: 2026-11-30\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.00568",
+    "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "生成式推荐"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties. Moreover, RFS is plug-and-play and incurs negligible computational overhead with our optimized kernel. We extensively evaluate RFS across diverse quantization paradigms, spanning integer and floating-point quantization, weight and activation quantization, as well as quantization-aware trai",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.00568",
+    "notes": "OpenAlex: https://openalex.org/W7242029842\n作者: Tianyi Chen, Sihan Chen, Xiaoyi Qu, Dan Zhao, Ruomei Yan\n发表日期: 2026-11-30\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.61838/kman.jtesm.535",
+    "title": "A Recommender System for Developing Marketing Strategies for Online Products Based on Sentiment Analysis of User Reviews Using Deep Learning Algorithms",
+    "year": "2027",
+    "category": "生成式推荐",
+    "tags": [
+      "市场情绪",
+      "生成式推荐"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: This study aimed to develop a recommender system for formulating marketing strategies for online products based on sentiment analysis of user reviews and to compare the performance of deep learning algorithms in predicting product sales. This applied, descriptive-analytical study was based on textual data obtained from users of an online store. User reviews of products were employed as the primary input data, and the sentiments expressed in the reviews were classified into positive, negative, and neutral categories. Three deep learning algorithms—Convolutional Neural Network (CNN), Recurrent Neural Network (RNN), and Long Short-Term Memory (LSTM)—were implemented for sentiment analysis and sales prediction. The model incorporated product- and review-related features, including user sentiment, price, brand, quality, delivery, packaging, support, warranty, and other product characteristics. Model performance was comparatively evaluated using accuracy, precision, F1-score, recall, confusion matrices, and receiver operating characteristic (ROC) curves. Comparative results demonstrated th",
+    "status": "待读",
+    "url": "https://doi.org/10.61838/kman.jtesm.535",
+    "notes": "OpenAlex: https://openalex.org/W7212422481\n作者: Maryam Golmeshki, Alireza Farokh Bakht Foomani, Mohammad Taleghani, Narges Delafrooz\n发表日期: 2027-01-01\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48786/edbt.2027.29",
+    "title": "Benchmarking Embedding Compression as Physical Design for Vector Retrieval",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "码本稳定性"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Every vector database stores one dense embedding for each object, and the physical layout of that embedding column, from raw floats to reduced precision, quantized codes, or chained codecs, directly affects memory use, hardware cost, and retrieval quality. Yet this deployment decision is often made after a visual check to see whether a codec's quality loss appears acceptable. Such a practice cannot separate real safety from sampling noise, and our central result shows exactly where it breaks. We treat post-hoc embedding compression as a physical-design problem and present EmbedCatalog, a reproducible benchmark that tests 76 compression layouts for each (backbone, workload) pair: float16, scalar int8 and int4, truncation, binary, rescored binary, PQ, OPQ, and their compositions. Each layout is reported with paired bootstrap confidence intervals, randomization tests, TOST equivalence verdicts on nDCG@10 and Recall@100, and five-seed codebook variance. Across 23 (backbone, dataset) pairs spanning five backbones, dimensions 768–1536, and corpora of 3.6k–171k documents, the headline findi",
+    "status": "待读",
+    "url": "https://doi.org/10.48786/edbt.2027.29",
+    "notes": "OpenAlex: https://openalex.org/W7241966386\n作者: Jorge Martínez-Gil\n发表日期: 2026-12-01\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.1017/9781009775632.034",
+    "title": "The Political Economy of Canadian Telecommunications: Regulation, Competition, and Consolidation from the Nineteenth Century to the Platform Era",
+    "year": "2026",
+    "category": "金融市场",
+    "tags": [
+      "金融市场"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Telecommunications are network, platform, and utility industries and have been deeply tied to the advent of regulated capitalism in Canada from the late nineteenth century onward. Over four eras, overlapping regional, provincial, and national markets took shape – beginning with Bell’s early struggles with telegraph companies, the rise of public systems in the Prairies, and the extension of federal oversight to telegraphs and telephones under the Board of Railway Commissioners in 1906. This gave way to regional monopolies and structural separation (1920–1980), then to market liberalization, internet growth, convergence, and consolidation (1980–2015). The chapter closes with Rogers’ 2023 acquisition of Shaw, platform dominance, tougher competition law, and the Online News Act and Online Streaming Act. These shifts challenge decades of pro-market merger policy and hint at a broader framework to address concentrated digital markets, though Canada’s regulatory approach remains fragile, fragmented, and too hesitant to counter systemic risks. The tools of networks, platforms, and utilities ",
+    "status": "待读",
+    "url": "https://doi.org/10.1017/9781009775632.034",
+    "notes": "OpenAlex: https://openalex.org/W7242003308\n作者: Dwayne R. Winseck\n发表日期: 2026-12-02\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "openalex:w7167871313",
+    "title": "\"None of This Is Normal\": The Golden Age of Legal Bribery",
+    "year": "2026",
+    "category": "金融市场",
+    "tags": [
+      "特朗普言论",
+      "黄金"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Pennsylvania who signed a petition circulated by his super PAC. 5 The petition was nominally \"in support of free speech [and the] right to bear arms.\"6 Musk delivered such rewards, replete with oversized sweepstakes checks, that garnered exactly the attention, publicity, and incentives of the spectacle-by-design. 7 Functionally, however, Musk's petition-based rewards had little to do with free speech or the right to bear arms. Indeed, the scheme was more pernicious. As the nation's leading election scholar Rick Hasen puts it: \"Essentially what you're doing is you are . . .creating a lottery. You're creating a lottery where the only people eligible to participate in the lottery are people who register to vote, or are registered to vote, and that's illegal.\"8 Federal law is quite clear.52 U.S.C. § 10307(c) states that any individual who \"pays or offers to pay or accepts payment either for registration to vote or for voting shall be fined not more than $10,000 or imprisoned not more than five years, or both.\" 9 The obvious problem, however, goes right back to John Adams's point about vi",
+    "status": "待读",
+    "url": "https://openalex.org/W7167871313",
+    "notes": "OpenAlex: https://openalex.org/W7167871313\n作者: James J. Sample\n发表日期: 2026-12-01\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
   }
 ]
