@@ -134,5 +134,71 @@
     "status": "待读",
     "url": "https://doi.org/10.48550/arxiv.2610.16979",
     "notes": "OpenAlex: https://openalex.org/W7221834881\n作者: Jiajun Han, Guoxin Ma, Felix, Liangsheng Xu, Ruiqi Yu\n发表日期: 2026-10-12\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.09884",
+    "title": "Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Generative Retrieval (GR) has emerged as a promising paradigm for large-scale search, retrieving items through autoregressively generated Semantic Identifiers (SIDs). While hyperbolic space has shown great potential in dense retrieval for capturing taxonomical hierarchies and power-law distributions, its integration into GR remains largely unexplored. Existing methods typically construct SIDs via Euclidean quantization, reducing the induced prefix tree to a discrete constraint structure where parent-child relations lack geometric constraints. Consequently, standard Trie-based decoding cannot dynamically guide path expansion by hierarchical consistency. To address these, we propose \\textbf{Lore}ntz Prefix Entailment Cones for Hyperbolic \\textbf{G}enerative Product \\textbf{R}etrieval (\\textbf{LoreGR}). LoreGR first constructs SIDs using a Lorentz residual quantizer under hyperbolic distance. To preserve the tree taxonomy, we parameterize prefix nodes using depth-aware radial bands on the Lorentz manifold, modeling them as transitive hyperbolic entailment cones optimized via a pairwise ",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.09884",
+    "notes": "OpenAlex: https://openalex.org/W7248816083\n作者: Gaoming Zhang, Angqing Jiang, Liyuan Kong, Jianchun Song, Yuan Zhan\n发表日期: 2026-12-06\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.08742",
+    "title": "PAT: Popularity-Aware Tokenization for Generative Recommendation",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "生成式推荐"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Despite the effectiveness of generative recommendation via token-wise autoregressive generation, we find that it suffers from severe popularity bias, concentrating disproportionate exposure on popular items. Through systematic empirical analysis, we identify upstream token-level popularity bias as a key root cause: standard frequency-agnostic quantization maps popular items onto a narrow subset of semantic tokens, and the dominance of these tokens is further amplified during downstream generation. To address this issue at its source, we propose Popularity-Aware Tokenization (PAT), a backbone-agnostic framework that promotes higher popularity-weighted token entropy during tokenizer training. Because global token entropy over discrete assignments is non-differentiable in mini-batch training, PAT introduces a differentiable surrogate regularizer that tracks historical token popularity via an exponential moving average and guides local soft assignments away from over-concentrated tokens. Jointly optimizing this regularizer with the semantic reconstruction loss encourages a more balanced ",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.08742",
+    "notes": "OpenAlex: https://openalex.org/W7247812719\n作者: Yue Pan, Weiqin Yang, Bohao Wang, Xinyu Wang, Jing Cao\n发表日期: 2026-12-05\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.61838/kman.jtesm.535",
+    "title": "A Recommender System for Developing Marketing Strategies for Online Products Based on Sentiment Analysis of User Reviews Using Deep Learning Algorithms",
+    "year": "2027",
+    "category": "生成式推荐",
+    "tags": [
+      "市场情绪",
+      "生成式推荐"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: This study aimed to develop a recommender system for formulating marketing strategies for online products based on sentiment analysis of user reviews and to compare the performance of deep learning algorithms in predicting product sales. This applied, descriptive-analytical study was based on textual data obtained from users of an online store. User reviews of products were employed as the primary input data, and the sentiments expressed in the reviews were classified into positive, negative, and neutral categories. Three deep learning algorithms—Convolutional Neural Network (CNN), Recurrent Neural Network (RNN), and Long Short-Term Memory (LSTM)—were implemented for sentiment analysis and sales prediction. The model incorporated product- and review-related features, including user sentiment, price, brand, quality, delivery, packaging, support, warranty, and other product characteristics. Model performance was comparatively evaluated using accuracy, precision, F1-score, recall, confusion matrices, and receiver operating characteristic (ROC) curves. Comparative results demonstrated th",
+    "status": "待读",
+    "url": "https://doi.org/10.61838/kman.jtesm.535",
+    "notes": "OpenAlex: https://openalex.org/W7212422481\n作者: Maryam Golmeshki, Alireza Farokh Bakht Foomani, Mohammad Taleghani, Narges Delafrooz\n发表日期: 2027-01-01\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48786/edbt.2027.29",
+    "title": "Benchmarking Embedding Compression as Physical Design for Vector Retrieval",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "码本稳定性"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Every vector database stores one dense embedding for each object, and the physical layout of that embedding column, from raw floats to reduced precision, quantized codes, or chained codecs, directly affects memory use, hardware cost, and retrieval quality. Yet this deployment decision is often made after a visual check to see whether a codec's quality loss appears acceptable. Such a practice cannot separate real safety from sampling noise, and our central result shows exactly where it breaks. We treat post-hoc embedding compression as a physical-design problem and present EmbedCatalog, a reproducible benchmark that tests 76 compression layouts for each (backbone, workload) pair: float16, scalar int8 and int4, truncation, binary, rescored binary, PQ, OPQ, and their compositions. Each layout is reported with paired bootstrap confidence intervals, randomization tests, TOST equivalence verdicts on nDCG@10 and Recall@100, and five-seed codebook variance. Across 23 (backbone, dataset) pairs spanning five backbones, dimensions 768–1536, and corpora of 3.6k–171k documents, the headline findi",
+    "status": "待读",
+    "url": "https://doi.org/10.48786/edbt.2027.29",
+    "notes": "OpenAlex: https://openalex.org/W7241966386\n作者: Jorge Martínez-Gil\n发表日期: 2026-12-01\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.23863/kalem.2026.364",
+    "title": "Investigating Special Education Teachers Perspectives and Recommendations on Privacy Education for Individuals with Intellectual Disabilities",
+    "year": "2027",
+    "category": "生成式推荐",
+    "tags": [
+      "生成式推荐"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: This study aims to determine the opinions and recommendations of special education teachers regarding the privacy education of individuals with intellectual disabilities. Privacy education is a critical component for these individuals to ensure their physical safety, maintain social boundaries, and protect themselves against abuse. The research was designed as a descriptive phenomenological study, an approach particularly suited to exploring teachers' lived experiences and the meanings they attribute to those experiences. The study group consisted of 27 special education teachers working in public special education schools, special education and rehabilitation centers, and guidance research centers in a single metropolitan province in western Türkiye. Data were collected through semi-structured interviews and analyzed using inductive thematic analysis. The findings revealed that teachers generally define privacy through concepts of secrecy and personal space. A majority of participants further reported that, in the absence of structured privacy instruction, they observed socially uni",
+    "status": "待读",
+    "url": "https://doi.org/10.23863/kalem.2026.364",
+    "notes": "OpenAlex: https://openalex.org/W7225081154\n作者: Hatice Gürbüz, Özge ÜNLÜ\n发表日期: 2027-06-13\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
   }
 ]
