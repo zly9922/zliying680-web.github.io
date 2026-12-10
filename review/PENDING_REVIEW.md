@@ -1,27 +1,27 @@
 # 待审核论文（免费元数据版本）
 
-运行日期：2026-10-27（UTC）
+运行日期：2026-12-10（UTC）
 
 ⚠️ **仅供人工审核；尚未公开发布。** 内容由 OpenAlex 元数据和关键词规则生成，中文摘要没有自动翻译，请核实原文、日期、相关性并改写摘要。
 
 审核时在 PR 的 Files changed 中核查 papers.json；移除不合适论文后再合并。
 
-- **[Personalized LLM Recommendation with Semantic IDs: Autoregressive Beam Search vs. Multi-Token Prediction](https://doi.org/10.48550/arxiv.2610.15864)**（2026；生成式推荐；匹配分 15）
+- **[Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval](https://doi.org/10.48550/arxiv.2612.09884)**（2026；生成式推荐；匹配分 9）
   - 标签：Semantic ID
-  - 英文摘要（未经过 AI 翻译）: Large-scale personalization is shifting from embedding-table retrieval to LLM-based recommenders that generate the Semantic ID (SID) of the item to recommend, where each SID is a short sequence of discrete hierarchical content codes. A single instruction-tuned model can then unify retrieval, content understanding, and language, and recommend brand-new titles from their content alone using SID; then, how should…
+  - 英文摘要（未经过 AI 翻译）: Generative Retrieval (GR) has emerged as a promising paradigm for large-scale search, retrieving items through autoregressively generated Semantic Identifiers (SIDs). While hyperbolic space has shown great potential in dense retrieval for capturing taxonomical hierarchies and power-law distributions, its integration into GR remains largely unexplored. Existing methods typically construct SIDs via Euclidean qua…
 
-- **[Evolving Semantic Indexes for Generative Retrieval](https://doi.org/10.48550/arxiv.2610.28568)**（2026；生成式推荐；匹配分 14）
-  - 标签：Semantic ID
-  - 英文摘要（未经过 AI 翻译）: Generative retrieval (GR) casts search and recommendation as autoregressive generation of discrete semantic identifiers (SIDs). SID design largely determines GR quality, but its discrete, interdependent components (SID construction, collision handling, decoding, and training) cannot be optimized end-to-end with gradients and remain largely hand-designed. We introduce a framework that improves these components …
+- **[PAT: Popularity-Aware Tokenization for Generative Recommendation](https://doi.org/10.48550/arxiv.2612.08742)**（2026；生成式推荐；匹配分 8）
+  - 标签：生成式推荐
+  - 英文摘要（未经过 AI 翻译）: Despite the effectiveness of generative recommendation via token-wise autoregressive generation, we find that it suffers from severe popularity bias, concentrating disproportionate exposure on popular items. Through systematic empirical analysis, we identify upstream token-level popularity bias as a key root cause: standard frequency-agnostic quantization maps popular items onto a narrow subset of semantic tok…
 
-- **[Beyond Semantic IDs: Finite-Beam Reachability and Continuous-Query Generation in Generative Recommendation](https://doi.org/10.48550/arxiv.2610.12977)**（2026；生成式推荐；匹配分 13）
-  - 标签：Semantic ID
-  - 英文摘要（未经过 AI 翻译）: Generative recommendation (GR) of social media platforms commonly retrieves items by autoregressively decoding discrete Semantic IDs (SIDs) with finite-width beam search. This work examines how this output interface constrains whether held-out targets enter finite returned lists, while distinguishing catalog-wide scoreability from empirical top-K support. We introduce two continuous-query paradigms: CQG-Single…
+- **[A Recommender System for Developing Marketing Strategies for Online Products Based on Sentiment Analysis of User Reviews Using Deep Learning Algorithms](https://doi.org/10.61838/kman.jtesm.535)**（2027；生成式推荐；匹配分 7）
+  - 标签：市场情绪, 生成式推荐
+  - 英文摘要（未经过 AI 翻译）: This study aimed to develop a recommender system for formulating marketing strategies for online products based on sentiment analysis of user reviews and to compare the performance of deep learning algorithms in predicting product sales. This applied, descriptive-analytical study was based on textual data obtained from users of an online store. User reviews of products were employed as the primary input data, …
 
-- **[UniSGR-V2: Stepwise Target-Side Feature Anticipation and Crossing for Generative Recommendation](https://doi.org/10.48550/arxiv.2610.16132)**（2026；生成式推荐；匹配分 12）
+- **[Benchmarking Embedding Compression as Physical Design for Vector Retrieval](https://doi.org/10.48786/edbt.2027.29)**（2026；生成式推荐；匹配分 7）
   - 标签：码本稳定性
-  - 英文摘要（未经过 AI 翻译）: Semantic-ID-based generative recommendation unifies retrieval and ranking through autoregressive decoding but differs structurally from discriminative models, which can directly access rich target-item side features. The attributes are compressed into a finite codebook during quantization, while the target item remains undetermined during decoding and its features cannot be looked up. This target-side feature …
+  - 英文摘要（未经过 AI 翻译）: Every vector database stores one dense embedding for each object, and the physical layout of that embedding column, from raw floats to reduced precision, quantized codes, or chained codecs, directly affects memory use, hardware cost, and retrieval quality. Yet this deployment decision is often made after a visual check to see whether a codec's quality loss appears acceptable. Such a practice cannot separate re…
 
-- **[WeGR: Towards Unified Generative Retrieval via Behavior-aware Tokenization and Preference Alignment](https://doi.org/10.48550/arxiv.2610.16979)**（2026；生成式推荐；匹配分 12）
-  - 标签：码本稳定性
-  - 英文摘要（未经过 AI 翻译）: Generative retrieval (GR) offers a promising paradigm for industrial search by unifying candidate generation within an autoregressive framework. However, effectively leveraging user behaviors in industrial GR remains challenging: existing SID tokenization methods struggle to preserve collaborative signals while maintaining balanced codebook utilization, whereas reinforcement learning (RL) for prioritizing high…
+- **[Investigating Special Education Teachers Perspectives and Recommendations on Privacy Education for Individuals with Intellectual Disabilities](https://doi.org/10.23863/kalem.2026.364)**（2027；生成式推荐；匹配分 6）
+  - 标签：生成式推荐
+  - 英文摘要（未经过 AI 翻译）: This study aims to determine the opinions and recommendations of special education teachers regarding the privacy education of individuals with intellectual disabilities. Privacy education is a critical component for these individuals to ensure their physical safety, maintain social boundaries, and protect themselves against abuse. The research was designed as a descriptive phenomenological study, an approach …
