@@ -134,5 +134,136 @@
     "status": "待读",
     "url": "https://doi.org/10.48550/arxiv.2610.16979",
     "notes": "OpenAlex: https://openalex.org/W7221834881\n作者: Jiajun Han, Guoxin Ma, Felix, Liangsheng Xu, Ruiqi Yu\n发表日期: 2026-10-12\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.17611",
+    "title": "Factorizing Sequences for Generative Recommendation",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item's content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and cannot record which item comes next. We therefore introduce PAIR, which factorizes the sequence. Which items are used together shapes the SID, and which item comes next shapes the ranking. The tokenizer of PAIR, PairCode, gives items used together the same first token, learned from consecutive pairs counted in either order. PAIR then re-ranks the decoded candidates with the direction of those pairs. Because the first token pools evidence across the items that share it, older history items can be represented by their first token alone, which further improves accuracy. On three datasets, PAIR improve",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.17611",
+    "notes": "OpenAlex: https://openalex.org/W7251523376\n作者: Ahmad Bin Rabiah, Xiangyi Chen, Julian John McAuley\n发表日期: 2026-12-10\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.09884",
+    "title": "Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Generative Retrieval (GR) has emerged as a promising paradigm for large-scale search, retrieving items through autoregressively generated Semantic Identifiers (SIDs). While hyperbolic space has shown great potential in dense retrieval for capturing taxonomical hierarchies and power-law distributions, its integration into GR remains largely unexplored. Existing methods typically construct SIDs via Euclidean quantization, reducing the induced prefix tree to a discrete constraint structure where parent-child relations lack geometric constraints. Consequently, standard Trie-based decoding cannot dynamically guide path expansion by hierarchical consistency. To address these, we propose \\textbf{Lore}ntz Prefix Entailment Cones for Hyperbolic \\textbf{G}enerative Product \\textbf{R}etrieval (\\textbf{LoreGR}). LoreGR first constructs SIDs using a Lorentz residual quantizer under hyperbolic distance. To preserve the tree taxonomy, we parameterize prefix nodes using depth-aware radial bands on the Lorentz manifold, modeling them as transitive hyperbolic entailment cones optimized via a pairwise ",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.09884",
+    "notes": "OpenAlex: https://openalex.org/W7248816083\n作者: Gaoming Zhang, Angqing Jiang, Liyuan Kong, Jianchun Song, Yuan Zhan\n发表日期: 2026-12-06\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.7274/35183311",
+    "title": "Layer-Wise Pruning, Automated Hyperparameter Tuning, and Precision-Aware Quantization for Neural Network Compression",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "码本稳定性"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Neural networks (NNs) typically demand large volumes of data and substantial storage capacity, especially when overparameterized, which often leads to redundancy and degraded performance. This work addresses redundant and/or unimportant weights through three new complementary model compression strategies: layer-wise pruning, automated hyperparameter tuning for pruning, and hardware-aware low-precision quantization. We first introduce JORTs, a novel layer-wise pruning method which combines Global Sparse Momentum SGD (GSM-SGD) first-order saliency scoring with Jenks' Natural Breaks classification to dynamically determine pruning thresholds per layer, mitigating the risk of layer collapse. We evaluate this approach across four well-established architectures including LeNet-5 and LeNet-300-100 on MNIST, and ResNet-56 and DenseNet-40 on CIFAR-10. Our method preserves near-original accuracy post-pruning for both LeNet models and maintains competitive top-1 accuracy and sparsity for ResNet-56 and DenseNet-40. We then extend JORTs to JORTsE, which automates the learning-rate, weight-decay, a",
+    "status": "待读",
+    "url": "https://doi.org/10.7274/35183311",
+    "notes": "OpenAlex: https://openalex.org/W7250360585\n作者: Jayden Vap\n发表日期: 2026-12-11\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.15597",
+    "title": "CodeSpec: Interpretable Spectrum-to-Molecular-Graph Translation via Dual Codebooks",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "码本稳定性"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Structure elucidation from vibrational spectra is a fundamental inverse problem in chemistry, requiring both accurate molecular prediction and interpretable spectrum-structure associations. Existing sequence-based methods typically translate spectra into SMILES strings, whose convention-dependent syntax and limited representation of local chemical environments hinder both molecular generation and peak-to-substructure interpretation. In this paper, we propose CodeSpec, a discrete cross-modal translation framework for de novo molecular structure elucidation. CodeSpec represents both modalities with learned discrete codebooks. A graph-based molecular tokenizer learns environment-aware atom-level tokens that preserve local structural context, while a spectral tokenizer discretizes continuous spectra using a Differential-Consistency Reconstruction objective that retains diagnostic peak morphology. An encoder-decoder Transformer then translates spectral tokens into molecular tokens, generating structures atom by atom rather than SMILES symbol by symbol. Experiments on QM9S-IR, QM9S-Raman, ",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.15597",
+    "notes": "OpenAlex: https://openalex.org/W7250277498\n作者: Yixin Song, Xiran He, Linjiang Chen, Jiang Xiao-jun, Chao Wang\n发表日期: 2026-12-08\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.23863/kalem.2026.364",
+    "title": "Investigating Special Education Teachers Perspectives and Recommendations on Privacy Education for Individuals with Intellectual Disabilities",
+    "year": "2027",
+    "category": "生成式推荐",
+    "tags": [
+      "生成式推荐"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: This study aims to determine the opinions and recommendations of special education teachers regarding the privacy education of individuals with intellectual disabilities. Privacy education is a critical component for these individuals to ensure their physical safety, maintain social boundaries, and protect themselves against abuse. The research was designed as a descriptive phenomenological study, an approach particularly suited to exploring teachers' lived experiences and the meanings they attribute to those experiences. The study group consisted of 27 special education teachers working in public special education schools, special education and rehabilitation centers, and guidance research centers in a single metropolitan province in western Türkiye. Data were collected through semi-structured interviews and analyzed using inductive thematic analysis. The findings revealed that teachers generally define privacy through concepts of secrecy and personal space. A majority of participants further reported that, in the absence of structured privacy instruction, they observed socially uni",
+    "status": "待读",
+    "url": "https://doi.org/10.23863/kalem.2026.364",
+    "notes": "OpenAlex: https://openalex.org/W7225081154\n作者: Hatice Gürbüz, Özge ÜNLÜ\n发表日期: 2027-06-13\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.1590/1808-057x20262570",
+    "title": "Dynamic correlations of equity market and economic policy uncertainty in South America",
+    "year": "2027",
+    "category": "金融市场",
+    "tags": [
+      "金融市场"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: This study examines the dynamic relationship between economic policy uncertainty (EPU) and equity markets in Brazil, Chile, and Argentina within the context of presidential elections and political episodes from 2010 to 2025. While the literature establishes a negative correlation between policy uncertainty and equity returns, it relies on low-frequency data that cannot capture the immediate market response to high-stakes political episodes. The dynamic conditional correlation (DCC)-generalized autoregressive conditional heteroscedasticity model was used to estimate time-varying correlations between 5-year credit default swap (CDS) spreads and equity indices. To address endogeneity, two-stage least squares was used to examine how presidential elections and political episodes affect these correlations. The Argentine sample is shorter (July 2023 to August 2025) due to data availability for that country. High-frequency analysis revealed a persistent negative co-movement between EPU and equity markets across all three countries. Electoral episodes and social commotions generate statistica",
+    "status": "待读",
+    "url": "https://doi.org/10.1590/1808-057x20262570",
+    "notes": "OpenAlex: https://openalex.org/W7204994874\n作者: Cláudio Marcelo Edwards Barros, Luiz Fernando Gresczyszin\n发表日期: 2027-01-01\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.62001/gsijses.2067804",
+    "title": "WEEKEND PRICE DISCOVERY IN TOKENIZED GOLD: INFORMATION, NOISE AND GEOPOLITICAL RISK",
+    "year": "2026",
+    "category": "金融市场",
+    "tags": [
+      "黄金"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Gold-backed tokens can be traded at any hour, but the markets where the gold price is set are closed every weekend. When geopolitical news arrives during a closure, only the token market can react to it, and this gives a natural experiment for price discovery outside trading hours. In this study, 326 weekend closures of the spot gold market between 2020 and 2026 are used (293 of them with both tokens trading) to test whether weekend trading in PAX Gold (PAXG) and Tether Gold (XAUT) anticipates the price at which gold reopens, and whether it does so better when a geopolitical shock occurs while gold is closed. With hourly prices matched to the spot market, weekend token returns predict the reopening gap of gold, but the slope is only 0.39 and the R² is 0.27. The part of the information not reflected at the reopening is not lost. Weekend token returns still predict gold returns 21 hours after the reopening (coefficient 0.46, conditional on the gap), and the predictive slope increased from 0.16 in 2020-2022 to 0.69 in 2025-2026. Geopolitical weekends are identified with the daily Geopol",
+    "status": "待读",
+    "url": "https://doi.org/10.62001/gsijses.2067804",
+    "notes": "OpenAlex: https://openalex.org/W7252447608\n作者: Mehmet Fatih Buğan\n发表日期: 2026-12-15\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.47772/ijriss.2026.101100850",
+    "title": "Financial Resilience in Geopolitical Shocks: A historical analysis with special reference to India, 1929-2026",
+    "year": "2026",
+    "category": "金融市场",
+    "tags": [
+      "码本稳定性",
+      "原油"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: In the 21st century, international goods and services are accessible at the tip of the finger, which also creates new challenges. Financial constraints and geopolitical tensions also have a taper tantrum effect. Financial crises are rarely the result of a single geopolitical or macroeconomic event, but the effect of pre-existing vulnerabilities through which shocks transmit. Severities of these depend on the response of domestic and international institutions and economies. This article analyses the effect of geopolitical and financial crashes on four criteria – fragility, trigger, propagation and response. The study considers major crisis episodes from 1929 to 2026 for empirical analysis. The historical cases include the great depression of 1929, the oil shock 1973-74, Japan’s assets-price collapse, the Asian Financial crisis 1997, 2008 crisis, the COVID-19 and the Russia-Ukraine War. For Asia specific episodes the study examines India’s 2013 Taper Tantrum, China’s 2015-16 financial turbulence, COVID-19 Market Shock and 2026 west Asia geo-political crisis along with relevant situati",
+    "status": "待读",
+    "url": "https://doi.org/10.47772/ijriss.2026.101100850",
+    "notes": "OpenAlex: https://openalex.org/W7252393556\n作者: Hetal S. Solanki, Komal D. Mistry\n发表日期: 2026-12-23\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.25148/lawrev.21.2.6",
+    "title": "Reimagining and Reconciling Antitrust and Access to Justice in the Political Economy",
+    "year": "2026",
+    "category": "金融市场",
+    "tags": [
+      "金融市场"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: The intersection of antitrust law and access to justice is most noticeable where concentrated control over legal information systems has created barriers that undermine both competitive markets and equitable access to the judicial system. While antitrust law traditionally focuses on market efficiency and consumer welfare, this narrow economic framework fails to address how information monopolies in the legal sector systematically exclude marginalized communities from accessing justice. The tension between data-driven innovation and market concentration is particularly acute in the legal sector, where the accumulation and control of legal information directly impacts democratic participation and the rule of law. Current antitrust enforcement, constrained by the consumer welfare standard, rarely extends beyond basic economic analysis to consider broader social justice implications. This limitation represents a fundamental mismatch between antitrust theory and the realities of information-dependent democracy. Through a political economy lens, this Article demonstrates that barriers to l",
+    "status": "待读",
+    "url": "https://doi.org/10.25148/lawrev.21.2.6",
+    "notes": "OpenAlex: https://openalex.org/W4413747398\n作者: Ashley Krenelka Chase\n发表日期: 2026-12-21\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.22561/3h52gt82",
+    "title": "BEYOND THE FEED: THE RELATIONSHIP BETWEEN TWITTER AND THE BEHAVIOR OF BRAZILIAN STOCKS",
+    "year": "2026",
+    "category": "金融市场",
+    "tags": [
+      "市场情绪"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: The objective of the research is to perform sentiment analysis on open Twitter profile posts and identify their relationship with abnormal returns on Brazilian companies with ADRs listed on the NYSE. To fill a gap in the analysis of social media use in emerging markets, we jointly employ sentiment analysis methodologies, using natural language processing, and event studies, using the cumulative abnormal return metric, in a sample of 529,180 tweets. Among the results, it is important to highlight the correlation between trading volumes and tweets. In turn, the relationship between market sentiment and stock returns is found in a small portion of companies and is associated with days of peak activity on Twitter or days when companies announce their results. The main contribution lies in the finding that information shocks from social networks are quickly absorbed by the market, reinforcing the semi-strong market efficiency hypothesis. Among the potential impacts, the relevance of information on the level of social media activity and its potential use in the investor decision-making pro",
+    "status": "待读",
+    "url": "https://doi.org/10.22561/3h52gt82",
+    "notes": "OpenAlex: https://openalex.org/W7127110545\n作者: Beatriz Amaral Tufureti, Joyce Menezes da Fonseca Tonin, Julyerme Matheus Tonin\n发表日期: 2026-12-15\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
   }
 ]
