@@ -134,5 +134,113 @@
     "status": "待读",
     "url": "https://doi.org/10.48550/arxiv.2610.16979",
     "notes": "OpenAlex: https://openalex.org/W7221834881\n作者: Jiajun Han, Guoxin Ma, Felix, Liangsheng Xu, Ruiqi Yu\n发表日期: 2026-10-12\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.36146",
+    "title": "Scale-aware Identifiers for Generative Recommendation",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID",
+      "RQ-VAE",
+      "码本稳定性"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Generative recommendation predicts the next item by autoregressively generating its semantic identifier (SID), making SID construction critical to recommendation performance. Existing hierarchical SID methods commonly use residual quantization (RQ), where each level selects a codeword and directly subtracts it from the residual. This update ignores the projection magnitude along the selected codeword and can produce non-orthogonal, non-minimum-norm residuals, leading to redundant decomposition across levels. Therefore, we propose Scale-aware Residual Quantization (SRQ), which computes projection magnitudes and subtracts the selected codeword with its corresponding scale, yielding an orthogonal, minimum-norm residual. To use the continuous magnitudes for autoregressive generation, we discretize them into quantile-based magnitude tokens. Together with codeword tokens, they form Scale-aware Identifiers for Generative Recommendation (SIGER). Moreover, SIGER can be integrated into two-stage training, unified tokenizer-recommender training, and LLM-based post-training. Analysis shows that ",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.36146",
+    "notes": "OpenAlex: https://openalex.org/W7254016167\n作者: Peiyao Xiao, Juan Zha, Zheng Li, Huiyuan Chen, Chaosheng Dong\n发表日期: 2026-12-22\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.35385",
+    "title": "Exploiting Complementary Item Information for Generative Recommendation",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR$^2$, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through interleaved temporal-view interaction while retaining independent prediction spaces and incorporating dense refinement. Its reranker further exploits multi-view predictions by combining generation evidence with directly learned item-level relevance. In both generation and re-ranking, we observe that jo",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.35385",
+    "notes": "OpenAlex: https://openalex.org/W7253994021\n作者: Zhongjin Zhang, Cong Fu, Jiazhi Xia\n发表日期: 2026-12-21\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.31790",
+    "title": "Diffusion Generative Retrieval of Ordered Slates",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: In generative retrieval, the model memorizes the index in its own parameters. In this setting, the recommender stores the catalog in its weights and emits each item directly as a tuple of semantic ID tokens, without an inference time candidate pool. Diffusion is a natural decoder when the entries of a list are chosen jointly. Most earlier diffusion approaches in generative retrieval operate along the identifier levels of a single item and assemble the slate from separate decodes. Diffusion Generative Retrieval of Ordered Slates (DiffROS) transposes this axis. It denoises a canvas that holds the full slate, with a slot for every position. At each identifier level, DiffROS predicts every slot in parallel, conditioned on the request and on the lower levels of all slots. The standard offline objectives, however, are modular in expectation. They score each item separately and add those scores across the slate. Ranking items by their marginals, or separate contributions, therefore already maximizes these objectives. On shared first-level codes, DiffROS orders the two halves of the target b",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.31790",
+    "notes": "OpenAlex: https://openalex.org/W7253928038\n作者: Saeid Allahdadian\n发表日期: 2026-12-19\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.34227",
+    "title": "Preference Optimization for LLM-Native Music Recommendation",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID",
+      "码本稳定性"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Recommending music for content creation is highly challenging due to extreme reward sparsity. To address this, we cast next-music recommendation as autoregressive generation over discrete Semantic IDs using a Llama-3.2-3B backbone, evaluating three post-training recipes from a shared SFT anchor: Direct Preference Optimization (DPO), Group Relative Policy Optimization (GRPO), and Self-Distillation Policy Optimization (SDPO). Testing on an industrial platform with hundreds of millions of users reveals that only DPO improves upon SFT at the decision-critical end, a result that holds under an alternate Semantic-ID codebook, and at roughly 7-16x lower computational training cost. Conversely, the on-policy options fail, and direct entropy and rollout-diversity measurements locate why: the low-entropy SFT anchor still samples distinct rollouts, but not rollouts a sparse reward can tell apart, so GRPO's group advantages vanish and SDPO's feedback-conditioned teacher never separates from its student. Interventions that manufacture sampling diversity without making it reward-bearing do not hel",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.34227",
+    "notes": "OpenAlex: https://openalex.org/W7253984438\n作者: Yihan Wu, Longfei Yun, Zhuosheng Liu, Ziyun Xu, Fei Liu\n发表日期: 2026-12-21\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.48550/arxiv.2612.34367",
+    "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+    "year": "2026",
+    "category": "生成式推荐",
+    "tags": [
+      "Semantic ID"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: Generative recommendation with explicit reasoning typically relies on sequence-level reinforcement learning, where a single outcome-level advantage is broadcast to all tokens in a rollout. However, for hierarchical Semantic IDs (SIDs), such coarse-grained supervision can induce conflicting credit signals: incorrect suffix decisions may be reinforced by positive advantages, while correct prefix decisions may be suppressed by negative ones. To address this issue, we propose \\textbf{DG-HCA}, a Dual-Granularity Hierarchical Credit Assignment framework for reasoning-based generative recommendation. DG-HCA grounds policy optimization in retrieval feedback from Constrained Beam Search and decomposes credit at two complementary granularities. At the reasoning-trajectory level, Ranking-Driven Reasoning Credit evaluates trajectories according to their retrieval quality. At the SID-action level, Target-Path SID Credit performs relative credit assignment over hierarchical decisions along the ground-truth path, while Target-Path Recovery provides additional supervision when Beam Search deviates f",
+    "status": "待读",
+    "url": "https://doi.org/10.48550/arxiv.2612.34367",
+    "notes": "OpenAlex: https://openalex.org/W7253945021\n作者: Yuqi Lu, Jiayuan Ma, Jiajun Sun, Chenrui Wang, Jianrui Shi\n发表日期: 2026-12-21\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.1590/1808-057x20262570",
+    "title": "Dynamic correlations of equity market and economic policy uncertainty in South America",
+    "year": "2027",
+    "category": "金融市场",
+    "tags": [
+      "金融市场"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: This study examines the dynamic relationship between economic policy uncertainty (EPU) and equity markets in Brazil, Chile, and Argentina within the context of presidential elections and political episodes from 2010 to 2025. While the literature establishes a negative correlation between policy uncertainty and equity returns, it relies on low-frequency data that cannot capture the immediate market response to high-stakes political episodes. The dynamic conditional correlation (DCC)-generalized autoregressive conditional heteroscedasticity model was used to estimate time-varying correlations between 5-year credit default swap (CDS) spreads and equity indices. To address endogeneity, two-stage least squares was used to examine how presidential elections and political episodes affect these correlations. The Argentine sample is shorter (July 2023 to August 2025) due to data availability for that country. High-frequency analysis revealed a persistent negative co-movement between EPU and equity markets across all three countries. Electoral episodes and social commotions generate statistica",
+    "status": "待读",
+    "url": "https://doi.org/10.1590/1808-057x20262570",
+    "notes": "OpenAlex: https://openalex.org/W7204994874\n作者: Cláudio Marcelo Edwards Barros, Luiz Fernando Gresczyszin\n发表日期: 2027-01-01\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.47772/ijriss.2026.101100850",
+    "title": "Financial Resilience in Geopolitical Shocks: A historical analysis with special reference to India, 1929-2026",
+    "year": "2026",
+    "category": "金融市场",
+    "tags": [
+      "码本稳定性",
+      "原油"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: In the 21st century, international goods and services are accessible at the tip of the finger, which also creates new challenges. Financial constraints and geopolitical tensions also have a taper tantrum effect. Financial crises are rarely the result of a single geopolitical or macroeconomic event, but the effect of pre-existing vulnerabilities through which shocks transmit. Severities of these depend on the response of domestic and international institutions and economies. This article analyses the effect of geopolitical and financial crashes on four criteria – fragility, trigger, propagation and response. The study considers major crisis episodes from 1929 to 2026 for empirical analysis. The historical cases include the great depression of 1929, the oil shock 1973-74, Japan’s assets-price collapse, the Asian Financial crisis 1997, 2008 crisis, the COVID-19 and the Russia-Ukraine War. For Asia specific episodes the study examines India’s 2013 Taper Tantrum, China’s 2015-16 financial turbulence, COVID-19 Market Shock and 2026 west Asia geo-political crisis along with relevant situati",
+    "status": "待读",
+    "url": "https://doi.org/10.47772/ijriss.2026.101100850",
+    "notes": "OpenAlex: https://openalex.org/W7252393556\n作者: Hetal S. Solanki, Komal D. Mistry\n发表日期: 2026-12-23\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
+  },
+  {
+    "id": "doi:10.25148/lawrev.21.2.6",
+    "title": "Reimagining and Reconciling Antitrust and Access to Justice in the Political Economy",
+    "year": "2026",
+    "category": "金融市场",
+    "tags": [
+      "金融市场"
+    ],
+    "summary": "英文摘要（未经过 AI 翻译）: The intersection of antitrust law and access to justice is most noticeable where concentrated control over legal information systems has created barriers that undermine both competitive markets and equitable access to the judicial system. While antitrust law traditionally focuses on market efficiency and consumer welfare, this narrow economic framework fails to address how information monopolies in the legal sector systematically exclude marginalized communities from accessing justice. The tension between data-driven innovation and market concentration is particularly acute in the legal sector, where the accumulation and control of legal information directly impacts democratic participation and the rule of law. Current antitrust enforcement, constrained by the consumer welfare standard, rarely extends beyond basic economic analysis to consider broader social justice implications. This limitation represents a fundamental mismatch between antitrust theory and the realities of information-dependent democracy. Through a political economy lens, this Article demonstrates that barriers to l",
+    "status": "待读",
+    "url": "https://doi.org/10.25148/lawrev.21.2.6",
+    "notes": "OpenAlex: https://openalex.org/W4413747398\n作者: Ashley Krenelka Chase\n发表日期: 2026-12-21\n请审核论文真实性、研究相关性，并补充中文研究笔记。"
   }
 ]
